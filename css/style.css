@@ -38,6 +38,25 @@ img {
   display: block;
 }
 
+/* Responsive Utilities */
+.pc-only {
+  display: block;
+}
+
+.sp-only {
+  display: none;
+}
+
+@media (max-width: 768px) {
+  .pc-only {
+    display: none;
+  }
+
+  .sp-only {
+    display: block;
+  }
+}
+
 /* Layout Containers */
 .container {
   max-width: 1200px;
@@ -90,9 +109,11 @@ header {
   padding: 0 40px;
 }
 
-.logo img {
-  height: 50px;
-  width: auto;
+.logo a {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: var(--accent-gold);
+  letter-spacing: 0.1em;
 }
 
 .nav-links {
@@ -118,14 +139,14 @@ header {
   align-items: center;
   justify-content: center;
   text-align: center;
-  background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('../img/line_oa_chat_260128_202755_group_0.jpg') center/cover no-repeat;
+  background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url('../img/line_oa_chat_260128_202755_group_0.jpg') center/cover no-repeat;
 }
 
 .hero-content h1 {
   font-size: 4rem;
   margin-bottom: 20px;
   letter-spacing: 0.2em;
-  text-shadow: 2px 2px 10px rgba(0,0,0,0.8);
+  text-shadow: 2px 2px 10px rgba(0, 0, 0, 0.8);
 }
 
 .hero-content p {
@@ -168,6 +189,32 @@ header {
   padding: 10px;
 }
 
+/* Mama Section */
+.mama-grid {
+  display: grid;
+  grid-template-columns: 1fr 1.2fr;
+  gap: 60px;
+  align-items: center;
+}
+
+.mama-image img {
+  border: 1px solid var(--border-color);
+  padding: 10px;
+  width: 100%;
+  border-radius: 4px;
+}
+
+.mama-text .lead {
+  font-size: 1.2rem;
+  color: var(--accent-gold);
+  margin-bottom: 20px;
+  font-weight: 500;
+}
+
+.mama-text p {
+  margin-bottom: 20px;
+}
+
 /* Features Section */
 .features-grid {
   display: grid;
@@ -196,15 +243,21 @@ header {
 /* Gallery Section */
 .gallery-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  grid-template-columns: repeat(3, 1fr);
   gap: 15px;
 }
 
 .gallery-item img {
   width: 100%;
-  height: 300px;
+  height: 250px;
   object-fit: cover;
   transition: 0.5s;
+}
+
+@media (max-width: 768px) {
+  .gallery-item img {
+    height: 150px;
+  }
 }
 
 .gallery-item:hover img {
@@ -223,9 +276,10 @@ header {
   border-collapse: collapse;
 }
 
-.info-table th, .info-table td {
+.info-table th,
+.info-table td {
   padding: 15px;
-  border-bottom: 1px solid rgba(255,255,255,0.1);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
   text-align: left;
 }
 
@@ -268,9 +322,15 @@ footer {
   border-top: 1px solid var(--border-color);
 }
 
-.footer-logo img {
-  height: 60px;
+.footer-logo {
   margin-bottom: 20px;
+}
+
+.footer-logo a {
+  font-size: 1.8rem;
+  font-weight: 700;
+  color: var(--accent-gold);
+  letter-spacing: 0.1em;
 }
 
 .sns-links {
@@ -287,14 +347,88 @@ footer {
 
 /* Responsive */
 @media (max-width: 991px) {
-  .hero-content h1 { font-size: 3rem; }
-  .concept-grid { grid-template-columns: 1fr; }
-  .features-grid { grid-template-columns: 1fr; }
-  .info-container { grid-template-columns: 1fr; }
+  .hero-content h1 {
+    font-size: 3rem;
+  }
+
+  .concept-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .mama-grid {
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+
+  .features-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .info-container {
+    grid-template-columns: 1fr;
+  }
 }
 
 @media (max-width: 768px) {
-  .nav-links { display: none; }
-  .hero-content h1 { font-size: 2.5rem; }
-  .section { padding: 50px 20px; }
+  .nav-links {
+    display: none;
+  }
+
+  .header-phone .btn-cta {
+    padding: 8px 12px !important;
+    font-size: 0.75rem !important;
+    white-space: nowrap;
+  }
+
+  .header-phone .btn-cta i {
+    margin-right: 4px;
+  }
+
+  .nav-container {
+    padding: 0 15px;
+  }
+
+  .logo a {
+    font-size: 1.1rem;
+  }
+
+  .hero-content h1 {
+    font-size: 2.5rem;
+  }
+
+  .concept-text h3 {
+    font-size: 1.5rem;
+    line-height: 1.4;
+  }
+
+  .info-table th,
+  .info-table td {
+    padding: 12px 10px;
+    font-size: 0.9rem;
+  }
+
+  .info-table th {
+    width: 90px;
+  }
+
+  .contact-card {
+    padding: 20px;
+  }
+
+  .contact-card h3 {
+    font-size: 1.3rem;
+    margin-bottom: 10px;
+  }
+
+  .contact-card p {
+    font-size: 0.9rem;
+  }
+
+  .phone-number {
+    font-size: 1.5rem !important;
+  }
+
+  .section {
+    padding: 50px 20px;
+  }
 }

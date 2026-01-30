@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="ja">
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -8,28 +9,33 @@
   <!-- Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&family=Noto+Sans+JP:wght@400;500;700&display=swap"
+    rel="stylesheet">
   <!-- Font Awesome -->
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
   <!-- Custom CSS -->
   <link rel="stylesheet" href="css/style.css">
 </head>
+
 <body>
 
   <header>
     <div class="nav-container">
       <div class="logo">
-        <a href="#"><img src="img/店舗ロゴ.JPG" alt="スナック サーバー ロゴ"></a>
+        <a href="#">スナック サーバー</a>
       </div>
       <nav class="nav-links">
         <a href="#about">CONCEPT</a>
         <a href="#features">FEATURES</a>
+        <a href="#mama">MAMA</a>
         <a href="#gallery">GALLERY</a>
         <a href="#info">INFORMATION</a>
         <a href="#access">ACCESS</a>
       </nav>
       <div class="header-phone">
-        <a href="tel:044-733-3897" class="btn-cta" style="padding: 10px 20px; font-size: 0.85rem;"><i class="fas fa-phone"></i> 予約・お問合せ</a>
+        <a href="tel:044-733-3897" class="btn-cta" style="padding: 10px 20px; font-size: 0.85rem;"><i
+            class="fas fa-phone"></i> 予約・お問合せ</a>
       </div>
     </div>
   </header>
@@ -38,9 +44,9 @@
     <!-- Hero Section -->
     <section class="hero">
       <div class="hero-content">
-        <span>SINCE 19xx</span> <!-- Placeholder year, can be updated -->
         <h1>スナック サーバー</h1>
-        <p>ママ手作りのお通しが食べ放題<br>新丸子で愛される、心安らぐ止まり木</p>
+        <p class="pc-only">ママ手作りのお通しが食べ放題<br>新丸子で愛される、心安らぐ止まり木</p>
+        <p class="sp-only">ママ手作りのお通し食べ放題！<br>新丸子の心安らぐ止まり木</p>
         <a href="tel:044-733-3897" class="btn-cta"><i class="fas fa-phone"></i> 044-733-3897</a>
       </div>
     </section>
@@ -53,9 +59,15 @@
       </div>
       <div class="concept-grid">
         <div class="concept-text">
-          <h3>一見さんでも肩肘張らずに<br>過ごせる落ち着いた空間</h3>
-          <p>スナック サーバーは、武蔵小杉・新丸子エリアで長年親しまれているスナックです。当店の自慢は何といっても「ママ手作りのお通し食べ放題」。</p>
-          <p>お一人様でも、グループでも、実家に帰ってきたような安心感と、美味しいお酒、そして楽しい会話を提供いたします。初めての方もどうぞお気軽にお立ち寄りください。</p>
+          <h3 class="pc-only">一見さんでも肩肘張らずに<br>過ごせる落ち着いた空間</h3>
+          <h3 class="sp-only">肩肘張らずに過ごせる<br>落ち着いた空間</h3>
+          <div class="pc-only">
+            <p>スナック サーバーは、武蔵小杉・新丸子エリアで長年親しまれているスナックです。当店の自慢は何といっても「ママ手作りのお通し食べ放題」。</p>
+            <p>お一人様でも、グループでも、実家に帰ってきたような安心感と、美味しいお酒、そして楽しい会話を提供いたします。初めての方もどうぞお気軽にお立ち寄りください。</p>
+          </div>
+          <div class="sp-only">
+            <p>武蔵小杉・新丸子で愛されるアットホームなスナックです。自慢の「ママ手作りお通し」を楽しみながら、実家のような安心感で素敵な夜をお過ごしください。</p>
+          </div>
         </div>
         <div class="concept-image">
           <img src="img/line_oa_chat_260128_202755_group_1.jpg" alt="店内の様子">
@@ -90,6 +102,30 @@
       </div>
     </section>
 
+    <!-- Mama Section -->
+    <section id="mama" class="section container">
+      <div class="section-title">
+        <span>MAMA</span>
+        <h2>ママの紹介</h2>
+      </div>
+      <div class="mama-grid">
+        <div class="mama-image">
+          <img src="img/self_intro.jpg" alt="スナック サーバー ママ">
+        </div>
+        <div class="mama-text">
+          <div class="pc-only">
+            <p class="lead">24歳からこのお店でママを務めています。<br>先代の想いを受け継ぎ、二代目ママとして、毎日お店に立っています。</p>
+            <p>お料理が好きで、お通しはできる限り手作り。<br>「美味しかったよ」の一言が、何よりの励みです。</p>
+            <p>お酒も大好きなので、その日の気分やお好みに合わせた一杯をご一緒できたら嬉しいです。<br>どうぞ気軽に、ふらっとお立ち寄りください。</p>
+          </div>
+          <div class="sp-only">
+            <p class="lead">24歳から店を守る、二代目ママです。</p>
+            <p>手作りのお通しとお酒をご用意して、毎日お店に立っています。どうぞお気軽にお立ち寄りください。</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
     <!-- Gallery Section -->
     <section id="gallery" class="section container">
       <div class="section-title">
@@ -99,7 +135,7 @@
       <div class="gallery-grid">
         <div class="gallery-item"><img src="img/line_oa_chat_260128_202755_group_2.jpg" alt="店内写真1"></div>
         <div class="gallery-item"><img src="img/line_oa_chat_260128_202755_group_3.jpg" alt="店内写真2"></div>
-        <div class="gallery-item"><img src="img/self_intro.jpg" alt="ママの自己紹介写真" id="mama-photo"></div>
+        <div class="gallery-item"><img src="img/line_oa_chat_260130_134805.jpg" alt="ママの自己紹介写真" id="mama-photo"></div>
       </div>
     </section>
 
@@ -115,7 +151,8 @@
             <table class="info-table">
               <tr>
                 <th>営業時間</th>
-                <td>月〜土曜日：20:00 〜 0:00</td>
+                <td class="pc-only">月〜土曜日：20:00 〜 0:00</td>
+                <td class="sp-only">月〜土 20:00〜0:00</td>
               </tr>
               <tr>
                 <th>定休日</th>
@@ -127,13 +164,15 @@
               </tr>
               <tr>
                 <th>所在地</th>
-                <td>〒211-0005<br>神奈川県川崎市中原区新丸子町915-42<br>小杉呉羽ビル 3階</td>
+                <td class="pc-only">〒211-0005<br>神奈川県川崎市中原区新丸子町915-42<br>小杉呉羽ビル 3階</td>
+                <td class="sp-only">川崎市中原区新丸子町915-42<br>小杉呉羽ビル 3階</td>
               </tr>
             </table>
           </div>
           <div class="contact-card">
             <h3>ご予約・お問合せ</h3>
-            <p>お席のご予約や、貸切のご相談など、お気軽にお電話ください。</p>
+            <p class="pc-only">お席のご予約や、貸切のご相談など、お気軽にお電話ください。</p>
+            <p class="sp-only">お気軽にお電話ください</p>
             <a href="tel:044-733-3897" class="phone-number">044-733-3897</a>
             <p style="font-size: 0.8rem; color: var(--text-secondary);">※混雑時はお電話に出られない場合がございます。</p>
           </div>
@@ -148,11 +187,14 @@
         <h2>アクセス</h2>
       </div>
       <div class="access-info">
-        <p><i class="fas fa-map-marker-alt" style="color: var(--accent-gold);"></i> 〒211-0005 神奈川県川崎市中原区新丸子町915-42 小杉呉羽ビル 3階</p>
+        <p><i class="fas fa-map-marker-alt" style="color: var(--accent-gold);"></i> 〒211-0005 神奈川県川崎市中原区新丸子町915-42
+          小杉呉羽ビル 3階</p>
         <p><i class="fas fa-train" style="color: var(--accent-gold);"></i> 東横線 新丸子駅西口 徒歩2分 / JR武蔵小杉駅 徒歩5分</p>
       </div>
       <div class="access-map">
-        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3245.008942364777!2d139.6606043!3d35.5781711!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x6018f5ec784e8b37%3A0x5c457317e6cbd212!2z44OR44OW44K544OK44OD44KvIOOCteODvOODkOODvA!5e0!3m2!1sja!2sjp!4v1769695134164!5m2!1sja!2sjp" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        <iframe
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3245.008942364777!2d139.6606043!3d35.5781711!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x6018f5ec784e8b37%3A0x5c457317e6cbd212!2z44OR44OW44K544OK44OD44KvIOOCteODvOODkOODvA!5e0!3m2!1sja!2sjp!4v1769695134164!5m2!1sja!2sjp"
+          allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
       </div>
     </section>
   </main>
@@ -160,7 +202,7 @@
   <footer>
     <div class="container">
       <div class="footer-logo">
-        <img src="img/店舗ロゴ.JPG" alt="スナック サーバー ロゴ">
+        <a href="#">スナック サーバー</a>
       </div>
       <div class="sns-links">
         <a href="https://www.instagram.com/mabo_dofu.1106/" target="_blank"><i class="fab fa-instagram"></i></a>
@@ -171,4 +213,5 @@
 
   <script src="js/main.js"></script>
 </body>
+
 </html>
